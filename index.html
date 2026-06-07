@@ -1,0 +1,322 @@
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=DM+Sans:wght@300;400;500&display=swap');
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+.cv {
+  font-family: 'DM Sans', sans-serif;
+  color: var(--color-text-primary);
+  max-width: 780px;
+  margin: 0 auto;
+  padding: 0 0 2rem;
+}
+
+.cv-header {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: end;
+  gap: 2rem;
+  padding: 2rem 2rem 1.5rem;
+  border-bottom: 2px solid var(--color-text-primary);
+  margin-bottom: 1.5rem;
+}
+
+.cv-name {
+  font-family: 'Playfair Display', serif;
+  font-size: 38px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  line-height: 1.1;
+}
+
+.cv-title {
+  font-size: 13px;
+  font-weight: 400;
+  color: var(--color-text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-top: 6px;
+}
+
+.cv-contacts {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+  font-size: 13px;
+  color: var(--color-text-secondary);
+}
+
+.cv-contacts a { color: var(--color-text-secondary); text-decoration: none; }
+
+.cv-body {
+  display: grid;
+  grid-template-columns: 1fr 260px;
+  gap: 0;
+  padding: 0 2rem;
+}
+
+.cv-main { padding-right: 2rem; border-right: 0.5px solid var(--color-border-tertiary); }
+.cv-side { padding-left: 1.5rem; }
+
+.section { margin-bottom: 1.8rem; }
+
+.section-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 11px;
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  color: var(--color-text-secondary);
+  margin-bottom: 1rem;
+  padding-bottom: 4px;
+  border-bottom: 0.5px solid var(--color-border-tertiary);
+}
+
+.entry { margin-bottom: 1.2rem; }
+
+.entry-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.entry-title {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--color-text-primary);
+  line-height: 1.3;
+}
+
+.entry-date {
+  font-size: 11px;
+  color: var(--color-text-secondary);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.entry-org {
+  font-size: 12px;
+  color: var(--color-text-secondary);
+  margin-top: 1px;
+  font-weight: 400;
+}
+
+.entry-desc {
+  font-size: 12.5px;
+  color: var(--color-text-secondary);
+  line-height: 1.6;
+  margin-top: 4px;
+}
+
+.tag {
+  display: inline-block;
+  font-size: 11px;
+  padding: 2px 8px;
+  border-radius: 20px;
+  background: var(--color-background-secondary);
+  color: var(--color-text-secondary);
+  border: 0.5px solid var(--color-border-tertiary);
+  margin: 2px 2px 2px 0;
+}
+
+.cert-item {
+  margin-bottom: 0.9rem;
+  padding-bottom: 0.9rem;
+  border-bottom: 0.5px solid var(--color-border-tertiary);
+}
+.cert-item:last-child { border-bottom: none; margin-bottom: 0; }
+
+.cert-name {
+  font-size: 12.5px;
+  font-weight: 500;
+  line-height: 1.3;
+  color: var(--color-text-primary);
+}
+
+.cert-meta {
+  font-size: 11px;
+  color: var(--color-text-secondary);
+  margin-top: 2px;
+}
+
+.skill-group { margin-bottom: 1rem; }
+.skill-label {
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: var(--color-text-secondary);
+  margin-bottom: 5px;
+}
+
+.lang-item {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12.5px;
+  padding: 3px 0;
+  color: var(--color-text-primary);
+}
+
+.dot-accent {
+  display: inline-block;
+  width: 5px; height: 5px;
+  border-radius: 50%;
+  background: var(--color-text-primary);
+  margin-right: 6px;
+  vertical-align: middle;
+  margin-bottom: 1px;
+}
+</style>
+
+<div class="cv">
+  <div class="cv-header">
+    <div>
+      <div class="cv-name">Prasannata<br>Pradhan</div>
+      <div class="cv-title">Geomatics Engineering Student</div>
+    </div>
+    <div class="cv-contacts">
+      <span>9847382137</span>
+      <a href="mailto:prasannatapradhan@gmail.com">prasannatapradhan@gmail.com</a>
+      <span>Dhulikhel-4, Kavre, Nepal</span>
+    </div>
+  </div>
+
+  <div class="cv-body">
+    <div class="cv-main">
+
+      <div class="section">
+        <div class="section-title">Education</div>
+        <div class="entry">
+          <div class="entry-header">
+            <div class="entry-title">Bachelor of Geomatics Engineering</div>
+            <div class="entry-date">2022 – present</div>
+          </div>
+          <div class="entry-org">Kathmandu University, Dhulikhel</div>
+        </div>
+        <div class="entry">
+          <div class="entry-header">
+            <div class="entry-title">+2 Science</div>
+            <div class="entry-date">2020 – 2022</div>
+          </div>
+          <div class="entry-org">Khwopa Secondary School</div>
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="section-title">Research</div>
+        <div class="entry">
+          <div class="entry-title">Predictive Modelling of Land Disputes in Nepal Using Machine Learning and Geospatial Data</div>
+          <div class="entry-desc">Co-authored research paper applying ML algorithms and geospatial analysis to predict land dispute-prone areas in Nepal.</div>
+          <div style="margin-top: 6px;">
+            <span class="tag">Machine Learning</span>
+            <span class="tag">GIS</span>
+            <span class="tag">Remote Sensing</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="section-title">Projects</div>
+
+        <div class="entry">
+          <div class="entry-title">GIS-Based Routing of Transmission Line – Tamakoshi to Kalinchowk</div>
+          <div class="entry-desc">Applied least cost path (LCP) method using GIS to determine optimal transmission line routing, integrating environmental, topographic, and social cost factors.</div>
+          <div style="margin-top: 6px;">
+            <span class="tag">GIS</span>
+            <span class="tag">Least Cost Path</span>
+            <span class="tag">Spatial Analysis</span>
+          </div>
+        </div>
+
+        <div class="entry">
+          <div class="entry-title">3D Modelling of KU Library</div>
+          <div class="entry-desc">Created a detailed 3D model of the Kathmandu University Library using geomatics survey techniques and modelling tools.</div>
+          <div style="margin-top: 6px;">
+            <span class="tag">3D Modelling</span>
+            <span class="tag">Surveying</span>
+          </div>
+        </div>
+
+        <div class="entry">
+          <div class="entry-title">Disaster Risk Simulator</div>
+          <div class="entry-desc">Developed a disaster risk simulation application in Java, enabling visualization and assessment of risk zones for disaster preparedness planning.</div>
+          <div style="margin-top: 6px;">
+            <span class="tag">Java</span>
+            <span class="tag">Risk Assessment</span>
+            <span class="tag">Simulation</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="section-title">Experience</div>
+        <div class="entry">
+          <div class="entry-header">
+            <div class="entry-title">Active Board Member</div>
+            <div class="entry-date">Present</div>
+          </div>
+          <div class="entry-org">Leo Club of Kabhre Banepa</div>
+          <div class="entry-desc">Contributing to community service initiatives and organizational management as an active board member.</div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="cv-side">
+
+      <div class="section">
+        <div class="section-title">Certifications</div>
+        <div class="cert-item">
+          <div class="cert-name">Basic Remote Sensing & Google Earth Engine</div>
+          <div class="cert-meta">DoGE, Kathmandu University · May 2026</div>
+          <div class="cert-meta">2-Day Workshop · BFPQA Project</div>
+        </div>
+        <div class="cert-item">
+          <div class="cert-name">UAVs in Precision Agriculture</div>
+          <div class="cert-meta">University of Twente & Geoversity · Apr 2025</div>
+          <div class="cert-meta">40-hour online course</div>
+        </div>
+        <div class="cert-item">
+          <div class="cert-name">Fundamentals of Remote Sensing</div>
+          <div class="cert-meta">NASA ARSET Program · Apr 2025</div>
+        </div>
+        <div class="cert-item">
+          <div class="cert-name">Using GIS to Solve Problems</div>
+          <div class="cert-meta">Esri Training · Mar 2025</div>
+          <div class="cert-meta">1.5-hour web course</div>
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="section-title">Technical Skills</div>
+        <div class="skill-group">
+          <div class="skill-label">GIS & Remote Sensing</div>
+          <div><span class="tag">ArcGIS</span><span class="tag">QGIS</span><span class="tag">Google Earth Engine</span><span class="tag">Remote Sensing</span></div>
+        </div>
+        <div class="skill-group">
+          <div class="skill-label">Programming</div>
+          <div><span class="tag">Java</span><span class="tag">Python</span><span class="tag">Machine Learning</span></div>
+        </div>
+        <div class="skill-group">
+          <div class="skill-label">Other</div>
+          <div><span class="tag">Graphic Design</span><span class="tag">3D Modelling</span><span class="tag">Critical Thinking</span><span class="tag">Management</span></div>
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="section-title">Languages</div>
+        <div class="lang-item"><span><span class="dot-accent"></span>Nepali</span><span style="font-size:11px;color:var(--color-text-secondary)">Native</span></div>
+        <div class="lang-item"><span><span class="dot-accent"></span>Newari</span><span style="font-size:11px;color:var(--color-text-secondary)">Native</span></div>
+        <div class="lang-item"><span><span class="dot-accent"></span>English</span><span style="font-size:11px;color:var(--color-text-secondary)">Proficient</span></div>
+      </div>
+
+      <div class="section">
+        <div class="section-title">Objective</div>
+        <p style="font-size:12.5px; line-height:1.65; color:var(--color-text-secondary);">Seeking opportunities to apply geomatics knowledge and technical abilities in line with current trends, contributing to meaningful organizational growth.</p>
+      </div>
+
+    </div>
+  </div>
+</div>
